@@ -1,4 +1,4 @@
-FROM ghcr.io/tailscale/tailscale:v1.106.3
+FROM ghcr.io/tailscale/tailscale:v1.106.4
 
 WORKDIR /config
 
